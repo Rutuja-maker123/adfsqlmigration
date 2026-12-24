@@ -1,0 +1,16 @@
+{
+	"name": "adf-dev-1stprj",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "1e317638-958a-498d-bd97-387c8259ba08",
+		"tenantId": "49742475-f3c1-4ff1-96e4-25314af9e635"
+	}
+}
